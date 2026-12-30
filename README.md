@@ -147,3 +147,8 @@ percorre em 4 horas?
 ## Conclusão
 
 A evolução dos modelos de prompting reflete o amadurecimento da interação entre humanos e LLMs. Dominar cada técnica permite criar prompts mais inteligentes, previsíveis e estratégicos: um diferencial competitivo em comunicação, negócios e tecnologia.
+
+## Licença
+
+Este guia está sob a licença [CC BY 4.0](LICENSE): você pode usar e adaptar, desde que dê os créditos ao autor.
+
